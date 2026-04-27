@@ -1,0 +1,70 @@
+---
+title: "Practice makes perfect "
+author: "XXX" 
+date: today 
+project: 
+  output-dir: Output
+  execute-dir: project
+toc: true 
+abstract-title: "Research question:"
+abstract: "......"
+format: 
+  html: 
+    embed-resources: true
+    number-sections: true
+    code-fold: true
+editor: visual 
+editor_options: 
+  chunk_output_type: console
+execute:
+  warning: false 
+  message: false
+  freeze: false 
+---
+
+## Prepare Session 
+
+Load the required libraries, import, screen and correct the data.
+
+```{r}
+
+```
+
+## Explore the data 
+
+```{r}
+1 + 1
+```
+
+### Nummerically 
+
+```{r}
+#| echo: false
+2 * 2
+```
+
+### Graphically
+
+```{r}
+
+```
+
+## Fit model 
+
+### Formulate and compare
+
+```{r}
+
+```
+
+### Validate the preferred model
+
+```{r}
+
+```
+
+## Interpret model
+
+```{r}
+
+```
